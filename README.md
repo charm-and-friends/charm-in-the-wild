@@ -42,6 +42,7 @@ Want to add your additional [bubbles](https://github.com/charmbracelet/bubbles) 
 - [OpenLore](https://github.com/aakarim/OpenLore) - A frontier knowledge base that's minimal, extensible and agent-native. Keeps your context current and insepctable. (_built with Wish_)
 - [pando](https://github.com/xseman/pando) - Terminal workspace for Claude Code, Codex, Gemini CLI, OpenCode or any shell: each session in its own Git worktree under a daemon that keeps it running when the TUI closes, with diff review and commit, an editor, and a CLI that waits on session status. (_built with Bubbles, Bubble Tea, Lip Gloss, Ultraviolet and x/vt_)
 - [paseo-tui](https://github.com/emielvangoor/paseo-tui) - Terminal client for Paseo: run and steer Claude Code, Codex, Copilot, OpenCode and Oh My Pi agents across projects and git worktrees, with live transcripts, question forms and plan usage. (_built with Bubbles, Bubble Tea, Glamour and Lip Gloss_)
+- [pins](https://github.com/Hokid/pins) - A TUI beside your coding agent where it pins its questions, approvals and notes for you to resolve, tick off or answer with a message. (_built with Bubbles, Bubble Tea, Glamour and Lip Gloss_)
 - [Plandex](https://github.com/plandex-ai/plandex) - A terminal-based AI coding engine for complex tasks. (_built with Bubble Tea_)
 - [qmax-code](https://github.com/Quality-Max/qmax-code) - QA-focused AI terminal agent with switchable inference, standalone repository tools, and optional QualityMax workflows. (_built with Bubble Tea, Lip Gloss and Glamour_)
 - [showagent](https://github.com/aytzey/showagent) - Browse, search, resume, branch, and convert local AI coding-agent sessions from one TUI. (_built with Bubbles, Bubble Tea and Lip Gloss_)
@@ -100,8 +101,8 @@ Want to add your additional [bubbles](https://github.com/charmbracelet/bubbles) 
 - [Trufflehog](https://github.com/trufflesecurity/trufflehog) - Find leaked credentials. (_built with Bubble Tea_)
 - [ubuntu-sys-audit](https://github.com/guanting112/ubuntu-sys-audit) - Read-only security audit for Ubuntu 18.04 to 26.04 servers: missing CVE fixes (backport-aware, from Ubuntu's OVAL data), backdoors, webshells and risky configuration, in one static binary. (_built with Bubbles, Bubble Tea and Lip Gloss_)
 - [WG Commander](https://github.com/AndrianBdn/wg-cmd) - A TUI for a simple WireGuard VPN setup. (_built with Bubble Tea_)
-- [whosent](https://github.com/kanywst/whosent) - Inspect agent delegation chains (OAuth token exchange, Biscuit, UCAN, macaroons): the human at the root, how authority narrows hop by hop, and the hop where trust breaks. (_built with Bubble Tea and Lip Gloss_)
-- [y509](https://github.com/kanywst/y509) - Inspect and validate X.509 certificate chains, catching the missing intermediates and bad ordering that break curl but not browsers. (_built with Bubbles, Bubble Tea, Lip Gloss and Huh_)
+- [whosent](https://github.com/dyokto/whosent) - Inspect agent delegation chains (OAuth token exchange, Biscuit, UCAN, macaroons): the human at the root, how authority narrows hop by hop, and the hop where trust breaks. (_built with Bubble Tea and Lip Gloss_)
+- [y509](https://github.com/dyokto/y509) - Inspect and validate X.509 certificate chains, catching the missing intermediates and bad ordering that break curl but not browsers. (_built with Bubbles, Bubble Tea, Lip Gloss and Huh_)
 
 ### Database Tools
 
