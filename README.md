@@ -251,6 +251,7 @@ Want to add your additional [bubbles](https://github.com/charmbracelet/bubbles) 
 - [Waves](https://github.com/llehouerou/waves) - Terminal music player with library browsing, queue management, and Soulseek integration. (_built with Bubble Tea, Lip Gloss_)
 - [rig.fm](https://github.com/MWhyte/rig) - Internet radio in your terminal, with one-keypress Shazam-style track identification. (_built with
   Bubble Tea, Bubbles, Lip Gloss_)
+- [ani-tv](https://github.com/Sudhanshu-Bharti/ani-tv) - Watch anime in your terminal with a streaming-site layout, cover art, resume and offline downloads. (_built with Bubble Tea, Lip Gloss, Bubbles_)
 
 
 ### Messaging and Communication
