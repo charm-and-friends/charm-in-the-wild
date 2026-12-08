@@ -274,6 +274,7 @@ Want to add your additional [bubbles](https://github.com/charmbracelet/bubbles) 
 - [portop](https://github.com/padovanl/portop) - An htop-style view of which process, systemd unit or container is using each TCP/UDP port, with the option to stop it. Runs on Linux, macOS and Windows. (_built with Bubble Tea, Bubbles and Lip Gloss_)
 - [snips.sh](https://snips.sh/) - SSH-powered pastebin with a human-friendly TUI and web UI. (_built with Bubble Tea and Wish_)
 - [sshu](https://github.com/vulcanshen/sshu) - A keyboard-driven TUI for SSH and SFTP, with a host book, a live terminal grid and two-sided file transfers. (_built with Bubble Tea and Lip Gloss_)
+- [tailmux](https://github.com/GrowlyX/tailmux) - Stay on several Tailscale tailnets at once; `tailmux setup` is a TUI for adding tailnets, logging in to each and editing the config. (_built with Bubble Tea, Huh and Lip Gloss_)
 - [tran](https://github.com/abdfnx/tran) - Securely transfer stuff between computers (based on [portal](https://github.com/ZinoKader/portal)). (_built with Bubble Tea_)
 - [wishlist](https://github.com/charmbracelet/wishlist) - An SSH directory and bastian. (_built with Bubble Tea_)
 
