@@ -98,6 +98,7 @@ Want to add your additional [bubbles](https://github.com/charmbracelet/bubbles) 
 <!-- In alphabetical order, please -->
 
 - [blackwall](https://github.com/ksemele/blackwall) - k9s-style terminal UI for Wazuh: agents, inventory, the alerts feed and per-agent login sessions, without the web dashboard. (_built with Bubble Tea and Lip Gloss_)
+- [JustRay](https://github.com/luynrs/justray) - A cross-platform terminal VPN client based on the sing-box core. (_built with Bubble Tea, Bubbles and Lip Gloss_)
 - [keyward](https://github.com/gateway-of-last-resort/keyward) - Manage SSH keys, edit ~/.ssh/config without reformatting it, and grade your SSH setup from A to F. (_built with Bubbles, Bubble Tea and Lip Gloss_)
 - [Trufflehog](https://github.com/trufflesecurity/trufflehog) - Find leaked credentials. (_built with Bubble Tea_)
 - [ubuntu-sys-audit](https://github.com/guanting112/ubuntu-sys-audit) - Read-only security audit for Ubuntu 18.04 to 26.04 servers: missing CVE fixes (backport-aware, from Ubuntu's OVAL data), backdoors, webshells and risky configuration, in one static binary. (_built with Bubbles, Bubble Tea and Lip Gloss_)
