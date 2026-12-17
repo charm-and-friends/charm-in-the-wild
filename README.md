@@ -180,6 +180,7 @@ Want to add your additional [bubbles](https://github.com/charmbracelet/bubbles) 
 - [tea-dash](https://github.com/gbarany/tea-dash) - A gh-dash-style dashboard for Gitea and Forgejo: PRs, issues, notifications, and CI runs. (_built with Bubble Tea, Bubbles, Lip Gloss and Glamour_)
 - [TermiPOSTMAN](https://github.com/Suryakantdsa/TermiPOSTMAN) - A beautiful and intuitive Postman-like API testing tool — right in your terminal. (_built with Bubble Tea_)
 - [termpicker](https://github.com/ChausseBenjamin/termpicker) - A colorpicker for your terminal.
+- [tie](https://github.com/haris-rancevas/tie) - A fast, mouse-friendly code editor for your terminal. (_built with Bubble Tea, Bubbles, Lip Gloss and Glamour_)
 - [trainer](https://github.com/rusinikita/trainer) - A Go concurrency coding interview simulator with learning materials. (_built with Bubble Tea_)
 - [ube](https://github.com/ramirezfernando/ube) - A lines of code counter. (_built with Bubble Tea_)
 - [weaver](https://github.com/medilies/weaver) - Open any project's tmux session with one command: windows, panes laid out in a grid, and their commands from a YAML file, with a browser that draws each window before it opens. (_built with Bubbles, Bubble Tea and Lip Gloss_)
