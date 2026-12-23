@@ -26,7 +26,7 @@ Want to add your additional [bubbles](https://github.com/charmbracelet/bubbles) 
 
 <!-- In alphabetical order, please -->
 
-- [agent-manager](https://github.com/YoanWai/agent-manager) - tmux TUI for Claude Code, Codex, OpenCode, Grok, Gemini CLI, and Pi: live status, a prompt without attaching, and in-terminal diff review. (_built with Bubbles, Bubble Tea and Lip Gloss_)
+- [agent-manager](https://github.com/wainmann/agent-manager) - tmux TUI for 14 AI coding CLIs, including Claude Code, Codex, OpenCode, and Gemini CLI: live status, a prompt without attaching, and in-terminal diff review. (_built with Bubbles, Bubble Tea and Lip Gloss_)
 - [agenttrace](https://github.com/luoyuctl/agenttrace) - TUI observability for AI coding-agent sessions. (_built with Bubbles, Bubble Tea and Lip Gloss_)
 - [bermuda](https://github.com/bon5co/bermuda) - Orchestration harness beneath Claude Code on the herdr terminal multiplexer: schedules agent jobs on a cron, runs declared flows a step of which can't be skipped, and gives agents a shared thread/claim/forum layer. (_built with Bubbles, Bubble Tea and Lip Gloss_)
 - [catude](https://github.com/catude/catude) - Terminal UI and CLI for Claude Code and Claude Desktop: where the tokens went, MCP servers and skills switched off per project, a subagent map, work profiles, a settings editor, a local security audit and live sessions. (_built with Bubble Tea and Lip Gloss_)
