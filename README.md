@@ -99,6 +99,7 @@ Want to add your additional [bubbles](https://github.com/charmbracelet/bubbles) 
 <!-- In alphabetical order, please -->
 
 - [blackwall](https://github.com/ksemele/blackwall) - k9s-style terminal UI for Wazuh: agents, inventory, the alerts feed and per-agent login sessions, without the web dashboard. (_built with Bubble Tea and Lip Gloss_)
+- [dnsrex](https://github.com/codevoid048/dnsrex) - Find the subdomains of a domain you own, check what each one serves over HTTP and TLS, and see what changed since the last scan. (_built with Bubble Tea, Bubbles and Lip Gloss_)
 - [JustRay](https://github.com/luynrs/justray) - A cross-platform terminal VPN client based on the sing-box core. (_built with Bubble Tea, Bubbles and Lip Gloss_)
 - [keyward](https://github.com/gateway-of-last-resort/keyward) - Manage SSH keys, edit ~/.ssh/config without reformatting it, and grade your SSH setup from A to F. (_built with Bubbles, Bubble Tea and Lip Gloss_)
 - [purrmit](https://github.com/gitua-dev/purrmit) - Permissions center for AI agent extensions: shows what the MCP servers, skills, plugins and hooks of Claude Code, Cursor, VS Code and Codex can reach, flags suspicious ones and checks a new one before you install it. (_built with Bubble Tea and Lip Gloss_)
